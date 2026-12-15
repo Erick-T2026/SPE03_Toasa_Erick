@@ -1,0 +1,34 @@
+Ingrese el numero de procesos (1 a 10): 4
+
+--- Proceso 1 ---
+Numero de proceso (ej. 1 para P1): 1
+Tiempo de llegada (TL): 0
+Rafaga de CPU (R) (1 a 10): 7
+
+--- Proceso 2 ---
+Numero de proceso (ej. 1 para P1): 2
+Tiempo de llegada (TL): 2
+Rafaga de CPU (R) (1 a 10): 4
+
+--- Proceso 3 ---
+Numero de proceso (ej. 1 para P1): 3
+Tiempo de llegada (TL): 4
+Rafaga de CPU (R) (1 a 10): 1
+
+--- Proceso 4 ---
+Numero de proceso (ej. 1 para P1): 4
+Tiempo de llegada (TL): 5
+Rafaga de CPU (R) (1 a 10): 4
+
+Diagrama de Gantt:
+P1[0-7] P2[7-11] P3[11-12] P4[12-16]
+
+Proceso TL      R       TF      TR      TE      TResp
+P1      0       7       7       7       0       0
+P2      2       4       11      9       5       5
+P3      4       1       12      8       7       7
+P4      5       4       16      11      7       7
+
+Retorno promedio:   8.75
+Espera promedio:    4.75
+Respuesta promedio: 4.75
